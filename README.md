@@ -1,8 +1,23 @@
-# TaskFlow Pro - Advanced To-Do & Productivity Manager
+# TaskFlow Pro – Advanced To-Do & Productivity Manager
 
-![Django](https://img.shields.io/badge/Django-5.2-0C4B33?logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-3.16-A30000?logo=django&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+## Live Demo
+
+**Live Application:** [https://taskflow-pro-hwcz.onrender.com](https://taskflow-pro-hwcz.onrender.com)
+
+**Source Code:** [github.com/aishwaryagangaraj-web/TaskFlow-Pro](https://github.com/aishwaryagangaraj-web/TaskFlow-Pro)
+
+**Demo Credentials**
+
+| Username | Password |
+|---|---|
+| `demo` | `DemoPass123!` |
+
+Hosted on [Render](https://render.com/).
+
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Django](https://img.shields.io/badge/Django-5.2-0C4B33?logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-3.16-A30000?logo=django&logoColor=white)](https://www.django-rest-framework.org/)
+[![Render Deployment](https://img.shields.io/badge/Deployment-Render-46E3B7?logo=render&logoColor=white)](https://taskflow-pro-hwcz.onrender.com)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=111827)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-22C55E)
@@ -13,10 +28,15 @@ The project demonstrates practical full-stack development skills including authe
 
 ## Table of Contents
 
+- [Live Demo](#live-demo)
+- [Project Highlights](#project-highlights)
 - [Project Overview](#project-overview)
 - [Aim of the Project](#aim-of-the-project)
+- [Architecture Overview](#architecture-overview)
+- [Features Showcase](#features-showcase)
 - [Key Features](#key-features)
 - [Tech Stack](#tech-stack)
+- [Portfolio Value](#portfolio-value)
 - [Folder Structure](#folder-structure)
 - [Backend API Endpoints](#backend-api-endpoints)
 - [Database Models](#database-models)
@@ -24,9 +44,22 @@ The project demonstrates practical full-stack development skills including authe
 - [Screenshots](#screenshots)
 - [Demo Video](#demo-video)
 - [Deployment](#deployment)
+- [Resume Project Description](#resume-project-description)
 - [Future Enhancements](#future-enhancements)
 - [Internship Submission](#internship-submission)
 - [Author](#author)
+
+## Project Highlights
+
+- ✅ Full-stack Django application
+- ✅ User authentication and authorization
+- ✅ Task CRUD operations
+- ✅ Dashboard analytics
+- ✅ Search and filtering
+- ✅ Dark/light mode
+- ✅ Responsive design
+- ✅ REST API integration
+- ✅ Cloud deployment on Render
 
 ## Project Overview
 
@@ -45,6 +78,27 @@ The project aims to build a practical, secure, and user-friendly productivity sy
 - Access a consistent experience across desktop, tablet, and mobile devices.
 
 From an engineering perspective, the project showcases the implementation of a complete CRUD workflow, RESTful architecture, authentication, authorization, database relationships, asynchronous frontend communication, and responsive UI development.
+
+## Architecture Overview
+
+TaskFlow Pro uses a clear client-server architecture. Django serves the frontend pages, exposes the REST API, handles authentication and authorization, and persists application data.
+
+| Layer | Technologies | Responsibility |
+|---|---|---|
+| Frontend | HTML, CSS, JavaScript, Chart.js | Responsive interface, API requests, theme management, and analytics visualization |
+| Backend | Python, Django, Django REST Framework | Routing, business logic, authentication, validation, permissions, and REST endpoints |
+| Database | SQLite | Relational storage for users and tasks |
+| Deployment | Render | Cloud application hosting, build execution, migrations, and static asset delivery |
+
+## Features Showcase
+
+| Area | Capabilities |
+|---|---|
+| Authentication | User registration and user login |
+| Task management | Task creation, editing, deletion, and completion tracking |
+| Analytics | Dashboard analytics and progress tracking |
+| Organization | Search and filtering |
+| Experience | Dark mode and a responsive UI |
 
 ## Key Features
 
@@ -111,6 +165,18 @@ From an engineering perspective, the project showcases the implementation of a c
 | Database | SQLite | Local relational data storage |
 | Authentication | Django sessions | Secure browser authentication |
 
+## Portfolio Value
+
+TaskFlow Pro demonstrates an end-to-end understanding of modern web application development:
+
+- **Backend development:** Organizes business logic across focused Django applications and uses the ORM for reliable data access.
+- **REST APIs:** Provides authenticated, serialized CRUD and analytics endpoints through Django REST Framework.
+- **Database design:** Models user-owned tasks with relational integrity, indexed query paths, timestamps, and structured status fields.
+- **Authentication:** Implements registration, session-based login/logout, CSRF protection, protected views, and object-level authorization.
+- **Frontend integration:** Connects a responsive vanilla JavaScript interface to backend APIs with validation, feedback states, and Chart.js analytics.
+- **Deployment:** Configures environment-based settings, production static-file serving, database migrations, Gunicorn, and Render hosting.
+- **Full-stack engineering:** Brings the database, backend, API, interface, security, and production deployment together as one working product.
+
 ## Folder Structure
 
 ```text
@@ -154,6 +220,7 @@ TaskFlow-Pro/
 |   |-- dashboard.html
 |   `-- tasks.html
 |-- .gitignore
+|-- build.sh
 |-- manage.py
 |-- requirements.txt
 `-- README.md
@@ -320,48 +387,67 @@ The frontend must be opened through Django. Opening the HTML files directly will
 
 ## Screenshots
 
-Add final application screenshots to a `docs/screenshots/` directory and replace the placeholders below.
+The following paths are reserved for final portfolio screenshots:
 
-| Landing Page | Productivity Dashboard |
+| View | Screenshot path |
 |---|---|
-| `Screenshot placeholder: docs/screenshots/landing-page.png` | `Screenshot placeholder: docs/screenshots/dashboard.png` |
-
-| Task Management | Dark Mode |
-|---|---|
-| `Screenshot placeholder: docs/screenshots/tasks.png` | `Screenshot placeholder: docs/screenshots/dark-mode.png` |
-
-Suggested screenshots:
-
-- Desktop landing page.
-- Login and registration forms.
-- Dashboard with populated analytics.
-- Task filtering and task editor modal.
-- Responsive mobile layout.
-- Light and dark themes.
+| Landing page | `docs/screenshots/landing-page.png` |
+| Login page | `docs/screenshots/login-page.png` |
+| Productivity dashboard | `docs/screenshots/dashboard.png` |
+| Task management | `docs/screenshots/tasks.png` |
+| Dark mode | `docs/screenshots/dark-mode.png` |
 
 ## Demo Video
 
-> **Demo video placeholder**
->
-> Add the LinkedIn, YouTube, Google Drive, or portfolio video URL here after recording the project walkthrough.
+Demo video link will be added after LinkedIn publication.
 
-A concise demo can cover registration, task creation, filtering, completion tracking, dashboard analytics, responsive behavior, and theme switching.
+**Live Application:** [https://taskflow-pro-hwcz.onrender.com](https://taskflow-pro-hwcz.onrender.com)
 
 ## Deployment
 
-> **Deployment URL placeholder:** Add the live application URL here.
+TaskFlow Pro is deployed on Render and is publicly available at [https://taskflow-pro-hwcz.onrender.com](https://taskflow-pro-hwcz.onrender.com).
 
-Before deploying to a production platform such as Render, Railway, or PythonAnywhere:
+The deployment uses:
 
-- Move `SECRET_KEY` into an environment variable.
-- Set `DEBUG = False`.
-- Configure production `ALLOWED_HOSTS` and trusted CSRF origins.
+- Gunicorn as the production WSGI server.
+- WhiteNoise for production static-file delivery.
+- Environment variables for `SECRET_KEY`, `DEBUG`, and `DATABASE_URL`.
+- An automated build script for dependency installation, static collection, migrations, and demo-data seeding.
+- Render for cloud hosting and continuous deployment.
+
+### Render Configuration
+
+| Setting | Value |
+|---|---|
+| Build command | `bash build.sh` |
+| Start command | `gunicorn taskflow_project.wsgi:application` |
+| Live URL | [taskflow-pro-hwcz.onrender.com](https://taskflow-pro-hwcz.onrender.com) |
+
+Required production environment variables:
+
+| Variable | Description |
+|---|---|
+| `SECRET_KEY` | Strong, private Django secret key |
+| `DEBUG` | Set to `False` in production |
+| `DATABASE_URL` | Render database connection URL when a managed database is used |
+
+Production deployment practices:
+
+- Keep `SECRET_KEY` in an environment variable.
+- Keep `DEBUG = False`.
+- Configure production `ALLOWED_HOSTS` and trusted CSRF origins when adding domains.
 - Use secure session and CSRF cookies over HTTPS.
-- Replace SQLite with PostgreSQL when appropriate.
-- Configure static-file collection and production static serving.
-- Use a production WSGI server such as Gunicorn where supported.
+- Use a managed PostgreSQL database when persistent production storage is required.
+- Collect and serve static files through WhiteNoise.
+- Run the application through Gunicorn.
 - Run migrations during deployment.
 - Never commit production secrets or database credentials.
+
+## Resume Project Description
+
+### TaskFlow Pro – Advanced To-Do & Productivity Manager
+
+Developed and deployed a full-stack productivity management platform using Python, Django, Django REST Framework, HTML, CSS, JavaScript, SQLite, and Render. Implemented authentication, task CRUD operations, dashboard analytics, search/filter functionality, responsive UI, dark mode, and cloud deployment.
 
 ## Future Enhancements
 
